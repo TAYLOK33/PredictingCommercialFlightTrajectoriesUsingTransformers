@@ -1,6 +1,4 @@
-# CS 555 Trajectory Prediction Project
-
-Our ML project for CS 555
+# Predicting Commercial Flight Trajectories Using Transformers
 
 This project predicts commercial aircraft trajectories using a transformer-based sequence model. It processes raw flight surveillance data, constructs structured trajectory datasets, and trains a neural model to predict future motion conditioned on route information.
 The implementation is modular and includes components for:
